@@ -1,20 +1,21 @@
-QA engineer turned builder. Test tooling, automation, and AI where it actually saves time. TypeScript, Python, Playwright. Writing at theqaperspective.com.
+### Charley Rutledge
 
-What I'm working on
-Most of my active projects are private while in development. Here's what's public:
-Automation — Playwright + pytest UI automation with HTML reports, video artifacts, and Claude/Telegram notifications.
-playwright-rules-framework — Rules-driven Playwright framework for AI-assisted test generation and maintenance.
-isocheck — ISO compliance audit tooling with Claude-powered project analysis.
-linkedin-ai-detector — Detects and redacts AI-generated content on LinkedIn.
-Prompts — Prompt collection for vibe coding workflows.
+QA engineer turned builder. I make testing and privacy tools, mostly with Python, Playwright and Claude.
 
-Stack
-Testing: Playwright (TS + Python), pytest, Page Object Model
+**Open source**
 
-Frontend: React, TypeScript, Tailwind
+- [Mothlamp](https://github.com/CharleyRutledge/mothlamp): test any website in plain English and get back a test you can rerun.
+- [PII Scrubber](https://github.com/CharleyRutledge/pii-scrubber): remove personal information from documents and images, on your own computer.
+- [SiteSweep](https://github.com/CharleyRutledge/SiteSweep): check a website for errors, accessibility problems and EU requirements.
 
-Backend: Express, Fastify, Supabase
+**Also building**
 
-AI: Claude, OpenAI
+[Meridian Data](https://meridiandata.eu): EU-sovereign software escrow (pre-launch).
 
-Ops: Vercel, GitHub Actions
+**Tools I work with**
+
+Python, TypeScript, Playwright, pytest, Claude, MCP
+
+**More**
+
+[theqaperspective.com](https://theqaperspective.com) · [LinkedIn](https://www.linkedin.com/in/charley-rutledge)
